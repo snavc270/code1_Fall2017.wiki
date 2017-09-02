@@ -5,3 +5,6 @@ Homework link
 
 Julia Morris--
 https://gist.github.com/juliamorris/3f8625562f3d89cd3da646808958fc72
+
+Aleksandra Jankowska--
+https://gist.github.com/janka303/d96b367808bcb438b9d8d532482b39da
