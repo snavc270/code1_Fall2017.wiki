@@ -14,3 +14,6 @@ https://gist.github.com/alariadiperna/133505a3e11aa2dc2f0e961aa2d82cda
 
 Noema Paredes--
 https://gist.github.com/noemaparedes/0838222e337158ce15d066ab0a69b21c
+
+Herbert Ramirez--
+https://herbramirez.github.io/code/code1/week1/sketch1.java
