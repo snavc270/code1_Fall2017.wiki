@@ -17,3 +17,6 @@ https://gist.github.com/noemaparedes/0838222e337158ce15d066ab0a69b21c
 
 Herbert Ramirez--
 https://herbramirez.github.io/code/code1/week1/sketch1.java
+
+Siyu Li--
+https://gist.github.com/tristatns/64286bd1aadd3ec47071744394fc482b
